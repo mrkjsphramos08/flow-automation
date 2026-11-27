@@ -1,0 +1,6 @@
+{
+  "name": "Flow Automation",
+  "description": "Local-first Chrome extension foundation for sequential AI media generation workflows and Google Flow integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
